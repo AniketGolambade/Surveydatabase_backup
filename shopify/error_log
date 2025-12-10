@@ -1,0 +1,5 @@
+[24-Sep-2025 08:03:55 UTC] PHP Warning:  mkdir(): File exists in /home/polling/public_html/shopify/src/Logger.php on line 9
+[24-Sep-2025 08:03:55 UTC] PHP Warning:  file_put_contents(/home/polling/public_html/shopify/logs/app.log/log_2025-09-24.txt): failed to open stream: No such file or directory in /home/polling/public_html/shopify/src/Logger.php on line 39
+[24-Sep-2025 08:03:55 UTC] PHP Warning:  file_put_contents(/home/polling/public_html/shopify/logs/app.log/log_2025-09-24.txt): failed to open stream: No such file or directory in /home/polling/public_html/shopify/src/Logger.php on line 39
+[24-Sep-2025 08:03:57 UTC] PHP Warning:  file_put_contents(/home/polling/public_html/shopify/logs/app.log/log_2025-09-24.txt): failed to open stream: No such file or directory in /home/polling/public_html/shopify/src/Logger.php on line 39
+[24-Sep-2025 08:03:57 UTC] PHP Warning:  file_put_contents(/home/polling/public_html/shopify/logs/app.log/log_2025-09-24.txt): failed to open stream: No such file or directory in /home/polling/public_html/shopify/src/Logger.php on line 39

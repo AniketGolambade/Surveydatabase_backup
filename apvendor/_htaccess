@@ -1,0 +1,6 @@
+RewriteEngine On
+
+# Exclude login page from redirection
+RewriteCond %{REQUEST_URI} !^/apvendor/login.php$ [NC]
+RewriteCond %{HTTP_COOKIE} !PHPSESSID
+RewriteRule ^(.*)$ /apvendor/login.php [R=302,L]

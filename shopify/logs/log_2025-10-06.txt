@@ -1,0 +1,12 @@
+[2025-10-06 17:18:29] [INFO] Processing email {"email":"wnapier@cinci.rr.com","source":"updated"}
+[2025-10-06 17:18:29] [INFO] Xverify check skipped (disabled in config) 
+[2025-10-06 17:18:31] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68e3f9e745bb0312288b4568","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-10-06 17:18:31] [INFO] Email logged to DB {"email":"wnapier@cinci.rr.com","source":"updated"}
+[2025-10-06 17:18:33] [INFO] Processing email {"email":"wnapier@cinci.rr.com","source":"checkout"}
+[2025-10-06 17:18:33] [WARNING] Duplicate email request skipped {"email":"wnapier@cinci.rr.com"}
+[2025-10-06 17:19:06] [INFO] Processing email {"email":"wnapier@cinci.rr.com","source":"checkout"}
+[2025-10-06 17:19:06] [INFO] Xverify check skipped (disabled in config) 
+[2025-10-06 17:19:07] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68e3f9e745bb0312288b4568","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-10-06 17:19:07] [INFO] Email logged to DB {"email":"wnapier@cinci.rr.com","source":"checkout"}
+[2025-10-06 17:19:27] [INFO] Processing email {"email":"wnapier@cinci.rr.com","source":"created"}
+[2025-10-06 17:19:27] [WARNING] Duplicate email request skipped {"email":"wnapier@cinci.rr.com"}

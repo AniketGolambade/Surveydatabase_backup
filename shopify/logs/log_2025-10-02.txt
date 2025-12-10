@@ -1,0 +1,32 @@
+[2025-10-02 16:40:37] [INFO] Processing email {"email":"photography@korczynski.com","source":"created"}
+[2025-10-02 16:40:37] [INFO] Xverify check skipped (disabled in config) 
+[2025-10-02 16:40:37] [INFO] Processing email {"email":"photography@korczynski.com","source":"updated"}
+[2025-10-02 16:40:37] [WARNING] Duplicate email request skipped {"email":"photography@korczynski.com"}
+[2025-10-02 16:40:39] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68deab0746bb03f18c8b4567","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-10-02 16:40:39] [INFO] Email logged to DB {"email":"photography@korczynski.com","source":"created"}
+[2025-10-02 18:19:41] [INFO] Processing email {"email":"lizcourey@comcast.net","source":"created"}
+[2025-10-02 18:19:41] [INFO] Xverify check skipped (disabled in config) 
+[2025-10-02 18:19:41] [INFO] Processing email {"email":"lizcourey@comcast.net","source":"updated"}
+[2025-10-02 18:19:41] [WARNING] Duplicate email request skipped {"email":"lizcourey@comcast.net"}
+[2025-10-02 18:19:42] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68dec23e46bb03bdc68b456d","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-10-02 18:19:42] [INFO] Email logged to DB {"email":"lizcourey@comcast.net","source":"created"}
+[2025-10-02 18:21:03] [INFO] Processing email {"email":"lizcourey@comcast.net","source":"updated"}
+[2025-10-02 18:21:03] [INFO] Xverify check skipped (disabled in config) 
+[2025-10-02 18:21:04] [INFO] Processing email {"email":"lizcourey@comcast.net","source":"checkout"}
+[2025-10-02 18:21:04] [WARNING] Duplicate email request skipped {"email":"lizcourey@comcast.net"}
+[2025-10-02 18:21:04] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68dec23e46bb03bdc68b456d","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-10-02 18:21:04] [INFO] Email logged to DB {"email":"lizcourey@comcast.net","source":"updated"}
+[2025-10-02 21:43:09] [INFO] Processing email {"email":"rampysheds@gmail.com","source":"created"}
+[2025-10-02 21:43:09] [INFO] Xverify check skipped (disabled in config) 
+[2025-10-02 21:43:10] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68def1ee43bb0342768b4567","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-10-02 21:43:10] [INFO] Email logged to DB {"email":"rampysheds@gmail.com","source":"created"}
+[2025-10-02 21:45:57] [INFO] Processing email {"email":"rampysheds@gmail.com","source":"updated"}
+[2025-10-02 21:45:57] [INFO] Xverify check skipped (disabled in config) 
+[2025-10-02 21:45:58] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68def1ee43bb0342768b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-10-02 21:45:58] [INFO] Email logged to DB {"email":"rampysheds@gmail.com","source":"updated"}
+[2025-10-02 21:45:59] [INFO] Processing email {"email":"rampysheds@gmail.com","source":"checkout"}
+[2025-10-02 21:45:59] [WARNING] Duplicate email request skipped {"email":"rampysheds@gmail.com"}
+[2025-10-02 22:51:11] [INFO] Processing email {"email":"rampysheds@gmail.com","source":"checkout"}
+[2025-10-02 22:51:11] [INFO] Xverify check skipped (disabled in config) 
+[2025-10-02 22:51:13] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68def1ee43bb0342768b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-10-02 22:51:13] [INFO] Email logged to DB {"email":"rampysheds@gmail.com","source":"checkout"}

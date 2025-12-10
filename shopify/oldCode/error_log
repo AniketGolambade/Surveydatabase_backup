@@ -1,0 +1,26 @@
+[23-Sep-2025 12:39:15 UTC] PHP Warning:  curl_getinfo() expects parameter 1 to be resource, null given in /home/polling/public_html/shopify/index.php on line 37
+[23-Sep-2025 12:39:15 UTC] PHP Warning:  curl_getinfo() expects parameter 1 to be resource, null given in /home/polling/public_html/shopify/index.php on line 37
+[23-Sep-2025 12:41:48 UTC] PHP Warning:  curl_getinfo() expects parameter 1 to be resource, null given in /home/polling/public_html/shopify/index.php on line 37
+[23-Sep-2025 12:41:48 UTC] PHP Warning:  curl_getinfo() expects parameter 1 to be resource, null given in /home/polling/public_html/shopify/index.php on line 37
+[23-Sep-2025 12:45:35 UTC] PHP Warning:  curl_getinfo() expects parameter 1 to be resource, null given in /home/polling/public_html/shopify/index.php on line 37
+[23-Sep-2025 12:45:35 UTC] PHP Warning:  curl_getinfo() expects parameter 1 to be resource, null given in /home/polling/public_html/shopify/index.php on line 37
+[24-Sep-2025 07:37:55 UTC] PHP Fatal error:  Uncaught Error: Cannot access private property XverifyClient::$config in /home/polling/public_html/shopify/src/EmailProcessor.php:23
+Stack trace:
+#0 /home/polling/public_html/shopify/index.php(30): EmailProcessor->process('test@example.co...')
+#1 {main}
+  thrown in /home/polling/public_html/shopify/src/EmailProcessor.php on line 23
+[24-Sep-2025 07:39:23 UTC] PHP Fatal error:  Uncaught Error: Cannot access private property XverifyClient::$config in /home/polling/public_html/shopify/src/EmailProcessor.php:23
+Stack trace:
+#0 /home/polling/public_html/shopify/index.php(30): EmailProcessor->process('test@example.co...')
+#1 {main}
+  thrown in /home/polling/public_html/shopify/src/EmailProcessor.php on line 23
+[24-Sep-2025 07:40:10 UTC] PHP Fatal error:  Uncaught Error: Cannot access private property XverifyClient::$config in /home/polling/public_html/shopify/src/EmailProcessor.php:40
+Stack trace:
+#0 /home/polling/public_html/shopify/index.php(30): EmailProcessor->process('test@example.co...')
+#1 {main}
+  thrown in /home/polling/public_html/shopify/src/EmailProcessor.php on line 40
+[24-Sep-2025 07:42:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Logger::warning() in /home/polling/public_html/shopify/src/EmailProcessor.php:48
+Stack trace:
+#0 /home/polling/public_html/shopify/index.php(30): EmailProcessor->process('test@example.co...')
+#1 {main}
+  thrown in /home/polling/public_html/shopify/src/EmailProcessor.php on line 48

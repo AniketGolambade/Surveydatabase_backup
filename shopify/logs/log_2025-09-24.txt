@@ -1,0 +1,209 @@
+[2025-09-24 08:06:01] [INFO] Processing email {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 08:06:01] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 08:06:02] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a21446bb03d9218b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 08:06:02] [INFO] Email logged to DB {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 08:19:07] [INFO] Processing email {"email":"bob@biller.com"}
+[2025-09-24 08:19:07] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 08:19:08] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a97c49bb03ff378b4567","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 08:19:08] [INFO] Email logged to DB {"email":"bob@biller.com"}
+[2025-09-24 08:19:37] [INFO] Processing email {"email":"bob@biller.com"}
+[2025-09-24 08:19:37] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 08:19:38] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a97c49bb03ff378b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 08:19:38] [INFO] Email logged to DB {"email":"bob@biller.com"}
+[2025-09-24 08:21:41] [INFO] Processing email {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 08:21:41] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 08:21:41] [INFO] Processing email {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 08:21:41] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 08:21:41] [ERROR] Missing email in request {"customer_id":7686063226991,"email_address":"harsh.gandhi@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T04:21:40-04:00"}}
+[2025-09-24 08:21:43] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a21446bb03d9218b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 08:21:43] [INFO] Email logged to DB {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 08:21:43] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a21446bb03d9218b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 08:21:43] [INFO] Email logged to DB {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 08:21:43] [ERROR] Missing email in request {"customer_id":7686063226991,"email_address":"harsh.gandhi@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T04:21:40-04:00"}}
+[2025-09-24 08:22:43] [ERROR] Missing email in request {"customer_id":7686063226991,"email_address":"harsh.gandhi@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T04:21:40-04:00"}}
+[2025-09-24 08:24:47] [ERROR] Missing email in request {"customer_id":7686063226991,"email_address":"harsh.gandhi@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T04:21:40-04:00"}}
+[2025-09-24 08:29:47] [ERROR] Missing email in request {"customer_id":7686063226991,"email_address":"harsh.gandhi@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T04:21:40-04:00"}}
+[2025-09-24 08:51:49] [ERROR] Missing email in request {"customer_id":7686063226991,"email_address":"harsh.gandhi@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T04:21:40-04:00"}}
+[2025-09-24 09:21:50] [ERROR] Missing email in request {"customer_id":7686063226991,"email_address":"harsh.gandhi@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T04:21:40-04:00"}}
+[2025-09-24 10:21:50] [ERROR] Missing email in request {"customer_id":7686063226991,"email_address":"harsh.gandhi@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T04:21:40-04:00"}}
+[2025-09-24 10:30:07] [INFO] Processing email {"email":"gandhih72727@gmail.com"}
+[2025-09-24 10:30:07] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 10:30:07] [ERROR] Missing email in request {"customer_id":7686127386735,"email_address":"gandhih72727@gmail.com","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T06:30:06-04:00"}}
+[2025-09-24 10:30:08] [INFO] Processing email {"email":"gandhih72727@gmail.com"}
+[2025-09-24 10:30:08] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 10:30:08] [ERROR] Missing email in request {"customer_id":7686127386735,"email_address":"gandhih72727@gmail.com","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T06:30:06-04:00"}}
+[2025-09-24 10:30:09] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3c83045bb039cbc8b4567","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 10:30:09] [INFO] Email logged to DB {"email":"gandhih72727@gmail.com"}
+[2025-09-24 10:30:09] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3c83045bb039cbc8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 10:30:09] [INFO] Email logged to DB {"email":"gandhih72727@gmail.com"}
+[2025-09-24 10:31:09] [ERROR] Missing email in request {"customer_id":7686127386735,"email_address":"gandhih72727@gmail.com","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T06:30:06-04:00"}}
+[2025-09-24 10:33:11] [ERROR] Missing email in request {"customer_id":7686127386735,"email_address":"gandhih72727@gmail.com","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T06:30:06-04:00"}}
+[2025-09-24 10:38:12] [ERROR] Missing email in request {"customer_id":7686127386735,"email_address":"gandhih72727@gmail.com","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T06:30:06-04:00"}}
+[2025-09-24 10:58:46] [INFO] Processing email {"email":"gandhih72727@gmail.com"}
+[2025-09-24 10:58:46] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 10:58:47] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3c83045bb039cbc8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 10:58:47] [INFO] Email logged to DB {"email":"gandhih72727@gmail.com"}
+[2025-09-24 11:00:12] [ERROR] Missing email in request {"customer_id":7686127386735,"email_address":"gandhih72727@gmail.com","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T06:30:06-04:00"}}
+[2025-09-24 11:00:28] [ERROR] Missing email in request {"customer_id":7686127386735,"email_address":"gandhih72727@gmail.com","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T06:30:06-04:00"}}
+[2025-09-24 11:12:33] [ERROR] Missing email in request {"customer_id":7686324682863,"email_address":"aniket.golambade@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T07:12:31-04:00"}}
+[2025-09-24 11:12:33] [INFO] Processing email {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 11:12:33] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 11:12:33] [INFO] Processing email {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 11:12:33] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 11:12:34] [ERROR] Missing email in request {"customer_id":7686324682863,"email_address":"aniket.golambade@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T07:12:31-04:00"}}
+[2025-09-24 11:12:34] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3d22246bb03d8188b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 11:12:34] [INFO] Email logged to DB {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 11:12:34] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3d22246bb03d8188b4567","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 11:12:34] [INFO] Email logged to DB {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 11:13:35] [ERROR] Missing email in request {"customer_id":7686324682863,"email_address":"aniket.golambade@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T07:12:31-04:00"}}
+[2025-09-24 11:15:38] [ERROR] Missing email in request {"customer_id":7686324682863,"email_address":"aniket.golambade@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T07:12:31-04:00"}}
+[2025-09-24 11:20:46] [ERROR] Missing email in request {"customer_id":7686324682863,"email_address":"aniket.golambade@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T07:12:31-04:00"}}
+[2025-09-24 11:30:13] [ERROR] Missing email in request {"customer_id":7686127386735,"email_address":"gandhih72727@gmail.com","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T06:30:06-04:00"}}
+[2025-09-24 11:30:25] [ERROR] Missing email in request {"customer_id":7686127386735,"email_address":"gandhih72727@gmail.com","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T06:30:06-04:00"}}
+[2025-09-24 11:30:29] [ERROR] Missing email in request {"customer_id":7686127386735,"email_address":"gandhih72727@gmail.com","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T06:30:06-04:00"}}
+[2025-09-24 11:36:34] [INFO] Processing email {"email":"gandhih72727@gmail.com"}
+[2025-09-24 11:36:34] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 11:36:35] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3c83045bb039cbc8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 11:36:35] [INFO] Email logged to DB {"email":"gandhih72727@gmail.com"}
+[2025-09-24 11:39:30] [INFO] Processing email {"email":"gandhih72727@gmail.com"}
+[2025-09-24 11:39:30] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 11:39:31] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3c83045bb039cbc8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 11:39:31] [INFO] Email logged to DB {"email":"gandhih72727@gmail.com"}
+[2025-09-24 11:42:51] [ERROR] Missing email in request {"customer_id":7686324682863,"email_address":"aniket.golambade@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T07:12:31-04:00"}}
+[2025-09-24 11:46:37] [INFO] Processing email {"email":"gandhih72727@gmail.com"}
+[2025-09-24 11:46:37] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 11:46:38] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3c83045bb039cbc8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 11:46:38] [INFO] Email logged to DB {"email":"gandhih72727@gmail.com"}
+[2025-09-24 11:58:50] [INFO] Processing email {"email":"gandhih2727@gmail.com"}
+[2025-09-24 11:58:50] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 11:58:51] [INFO] Processing email {"email":"gandhih2727@gmail.com"}
+[2025-09-24 11:58:51] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 11:58:52] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3dcfb48bb034a418b4567","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 11:58:52] [INFO] Email logged to DB {"email":"gandhih2727@gmail.com"}
+[2025-09-24 11:58:52] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3dcfb48bb034a418b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 11:58:52] [INFO] Email logged to DB {"email":"gandhih2727@gmail.com"}
+[2025-09-24 12:04:32] [INFO] Processing email {"email":"gandhih2727+1@gmail.com"}
+[2025-09-24 12:04:32] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 12:04:32] [INFO] Processing email {"email":"gandhih2727+1@gmail.com"}
+[2025-09-24 12:04:32] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 12:04:33] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3de5142bb035d0b8b4568","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 12:04:33] [INFO] Email logged to DB {"email":"gandhih2727+1@gmail.com"}
+[2025-09-24 12:04:33] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3de5142bb035d0b8b4568","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 12:04:33] [INFO] Email logged to DB {"email":"gandhih2727+1@gmail.com"}
+[2025-09-24 12:08:46] [INFO] Processing email {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 12:08:46] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 12:08:46] [INFO] Processing email {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 12:08:46] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 12:08:47] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a21446bb03d9218b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 12:08:47] [INFO] Email logged to DB {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 12:08:47] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a21446bb03d9218b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 12:08:47] [INFO] Email logged to DB {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 12:12:52] [ERROR] Missing email in request {"customer_id":7686324682863,"email_address":"aniket.golambade@stepinsolutions.in","email_marketing_consent":{"state":"subscribed","opt_in_level":"single_opt_in","consent_updated_at":"2025-09-24T07:12:31-04:00"}}
+[2025-09-24 12:17:15] [INFO] Processing email {"email":"gandhih2727@gmail.com"}
+[2025-09-24 12:17:15] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 12:17:15] [INFO] Processing email {"email":"gandhih2727@gmail.com"}
+[2025-09-24 12:17:15] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 12:17:16] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3dcfb48bb034a418b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 12:17:16] [INFO] Email logged to DB {"email":"gandhih2727@gmail.com"}
+[2025-09-24 12:17:17] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3dcfb48bb034a418b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 12:17:17] [INFO] Email logged to DB {"email":"gandhih2727@gmail.com"}
+[2025-09-24 12:21:41] [INFO] Processing email {"email":"gandhih2727@gmail.com"}
+[2025-09-24 12:21:41] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 12:21:42] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3dcfb48bb034a418b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 12:21:42] [INFO] Email logged to DB {"email":"gandhih2727@gmail.com"}
+[2025-09-24 12:21:51] [INFO] Processing email {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 12:21:51] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 12:21:52] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a21446bb03d9218b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 12:21:52] [INFO] Email logged to DB {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 12:30:14] [INFO] Processing email {"email":"gandhih72727@gmail.com"}
+[2025-09-24 12:30:14] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 12:30:15] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3c83045bb039cbc8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 12:30:15] [INFO] Email logged to DB {"email":"gandhih72727@gmail.com"}
+[2025-09-24 12:30:26] [INFO] Processing email {"email":"gandhih72727@gmail.com"}
+[2025-09-24 12:30:26] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 12:30:27] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3c83045bb039cbc8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 12:30:27] [INFO] Email logged to DB {"email":"gandhih72727@gmail.com"}
+[2025-09-24 12:30:30] [INFO] Processing email {"email":"gandhih72727@gmail.com"}
+[2025-09-24 12:30:30] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 12:30:31] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3c83045bb039cbc8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 12:30:31] [INFO] Email logged to DB {"email":"gandhih72727@gmail.com"}
+[2025-09-24 13:01:51] [INFO] Processing email {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 13:01:51] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:01:52] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a21446bb03d9218b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:01:52] [INFO] Email logged to DB {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 13:03:16] [INFO] Processing email {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 13:03:16] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:03:17] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a21446bb03d9218b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:03:17] [INFO] Email logged to DB {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 13:04:33] [INFO] Processing email {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 13:04:33] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:04:33] [INFO] Processing email {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 13:04:33] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:04:35] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3ec6244bb03b07a8b4567","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:04:35] [INFO] Email logged to DB {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 13:04:35] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3ec6244bb03b07a8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:04:35] [INFO] Email logged to DB {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 13:12:53] [INFO] Processing email {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 13:12:53] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:12:54] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3ec6244bb03b07a8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:12:54] [INFO] Email logged to DB {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 13:17:55] [INFO] Processing email {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 13:17:55] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:17:57] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a21446bb03d9218b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:17:57] [INFO] Email logged to DB {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 13:30:47] [INFO] Processing email {"email":"bob@biller.com"}
+[2025-09-24 13:30:47] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:30:48] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a97c49bb03ff378b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:30:48] [INFO] Email logged to DB {"email":"bob@biller.com"}
+[2025-09-24 13:33:42] [INFO] Processing email {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 13:33:42] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:33:43] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a21446bb03d9218b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:33:43] [INFO] Email logged to DB {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 13:35:17] [INFO] Processing email {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 13:35:17] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:35:18] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a21446bb03d9218b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:35:18] [INFO] Email logged to DB {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 13:39:35] [INFO] Processing email {"email":"gandhih72727@gmail.com"}
+[2025-09-24 13:39:35] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:39:35] [INFO] Processing email {"email":"gandhih72727@gmail.com"}
+[2025-09-24 13:39:35] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:39:36] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3c83045bb039cbc8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:39:36] [INFO] Email logged to DB {"email":"gandhih72727@gmail.com"}
+[2025-09-24 13:39:36] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3c83045bb039cbc8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:39:36] [INFO] Email logged to DB {"email":"gandhih72727@gmail.com"}
+[2025-09-24 13:45:51] [INFO] Processing email {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 13:45:51] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:45:52] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3ec6244bb03b07a8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:45:52] [INFO] Email logged to DB {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 13:47:01] [INFO] Processing email {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 13:47:01] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:47:03] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3a21446bb03d9218b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:47:03] [INFO] Email logged to DB {"email":"harsh.gandhi@stepinsolutions.in"}
+[2025-09-24 13:47:21] [INFO] Processing email {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 13:47:21] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:47:23] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3ec6244bb03b07a8b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:47:23] [INFO] Email logged to DB {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 13:49:21] [INFO] Processing email {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 13:49:21] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:49:22] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3f6e246bb03be8a8b456c","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:49:22] [INFO] Email logged to DB {"email":"aniket.golambade@stepinsolutions.in"}
+[2025-09-24 13:50:05] [INFO] Processing email {"email":"aniketgolambade@gmail.com"}
+[2025-09-24 13:50:05] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:50:05] [INFO] Processing email {"email":"aniketgolambade@gmail.com"}
+[2025-09-24 13:50:05] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 13:50:06] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3f70e42bb0317208b4567","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:50:06] [INFO] Email logged to DB {"email":"aniketgolambade@gmail.com"}
+[2025-09-24 13:50:07] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d3f70e42bb0317208b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 13:50:07] [INFO] Email logged to DB {"email":"aniketgolambade@gmail.com"}
+[2025-09-24 17:30:47] [INFO] Processing email {"email":"gomarkb@gmail.com"}
+[2025-09-24 17:30:47] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 17:30:47] [INFO] Processing email {"email":"gomarkb@gmail.com"}
+[2025-09-24 17:30:47] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 17:30:49] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d42ac843bb03be868b456a","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 17:30:49] [INFO] Email logged to DB {"email":"gomarkb@gmail.com"}
+[2025-09-24 17:30:49] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d42ac843bb03be868b456a","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 17:30:49] [INFO] Email logged to DB {"email":"gomarkb@gmail.com"}
+[2025-09-24 17:31:22] [INFO] Processing email {"email":"gomarkb@gmail.com"}
+[2025-09-24 17:31:22] [INFO] Xverify check skipped (disabled in config) 
+[2025-09-24 17:31:23] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68d42ac843bb03be868b456a","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-09-24 17:31:23] [INFO] Email logged to DB {"email":"gomarkb@gmail.com"}

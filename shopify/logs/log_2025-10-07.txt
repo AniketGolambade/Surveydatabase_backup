@@ -1,0 +1,16 @@
+[2025-10-07 15:31:16] [INFO] Processing email {"email":"john2handy@gmail.com","source":"updated"}
+[2025-10-07 15:31:16] [INFO] Xverify check skipped (disabled in config) 
+[2025-10-07 15:31:17] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68e5324545bb03bc268b4567","rows":1,"created":1,"updated":0,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-10-07 15:31:17] [INFO] Email logged to DB {"email":"john2handy@gmail.com","source":"updated"}
+[2025-10-07 15:37:45] [INFO] Processing email {"email":"john2handy@gmail.com","source":"checkout"}
+[2025-10-07 15:37:45] [INFO] Xverify check skipped (disabled in config) 
+[2025-10-07 15:37:46] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68e5324545bb03bc268b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-10-07 15:37:46] [INFO] Email logged to DB {"email":"john2handy@gmail.com","source":"checkout"}
+[2025-10-07 15:46:17] [INFO] Processing email {"email":"john2handy@gmail.com","source":"created"}
+[2025-10-07 15:46:17] [INFO] Xverify check skipped (disabled in config) 
+[2025-10-07 15:46:18] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68e5324545bb03bc268b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-10-07 15:46:18] [INFO] Email logged to DB {"email":"john2handy@gmail.com","source":"created"}
+[2025-10-07 15:50:30] [INFO] Processing email {"email":"john2handy@gmail.com","source":"updated"}
+[2025-10-07 15:50:30] [INFO] Xverify check skipped (disabled in config) 
+[2025-10-07 15:50:31] [INFO] Ongage upsert result {"listId":"1310353","response":{"metadata":{"error":false},"payload":{"_id":"68e5324545bb03bc268b4567","rows":1,"created":0,"updated":1,"revived":0,"success":1,"failed":0,"messages":[]}}}
+[2025-10-07 15:50:31] [INFO] Email logged to DB {"email":"john2handy@gmail.com","source":"updated"}

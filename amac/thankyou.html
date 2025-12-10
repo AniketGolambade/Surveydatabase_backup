@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMAC - The Conservative Senior Group</title>
+    <!--<link rel="stylesheet" href="style.css">-->
+    <link rel="icon" type="image/x-icon" href="https://www.americanpolling.org/amac/image/touch.webp" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+    /* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-blue: #1B365D;
+    --primary-red: #C41E3A;
+    --gold: #FFD700;
+    --white: #ffffff;
+    --light-gray: #f8f9fa;
+    --dark-gray: #2C2C2C;
+    --gradient-primary: linear-gradient(135deg, #1B365D 0%, #2C4A7A 100%);
+    --gradient-red: linear-gradient(45deg, #C41E3A 0%, #FF4444 100%);
+    --shadow-soft: 0 4px 20px rgba(0,0,0,0.1);
+    --shadow-strong: 0 8px 30px rgba(0,0,0,0.2);
+    --border-radius: 12px;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.6;
+    color: var(--dark-gray);
+    background-color: var(--white);
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* Header */
+header {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    box-shadow: var(--shadow-soft);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+header .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    height: 60px;
+    width: auto;
+    transition: var(--transition);
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+
+@keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 5px rgba(196, 30, 58, 0.5); }
+    50% { box-shadow: 0 0 20px rgba(196, 30, 58, 0.8); }
+}
+
+
+.logo-container {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+
+/* Testimonials */
+.testimonials {
+    background: white;
+    padding: 145px 0 35px;
+    text-align: center;
+}
+
+.testimonials .section-title {
+    color: var(--primary-blue);
+    margin-bottom: 50px;
+}
+
+.testimonial-card {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: var(--shadow-strong);
+    position: relative;
+    border: 1px solid rgba(27, 54, 93, 0.1);
+}
+
+
+
+.testimonial-content p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    
+    margin-bottom: 30px;
+    color: #E21D37;
+}
+
+
+/* Footer */
+footer {
+    background: var(--dark-gray);
+    color: white;
+    text-align: center;
+    padding: 60px 0;
+}
+
+footer p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+    opacity: 0.9;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Scroll Animations */
+.scroll-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.scroll-animate.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .logo-container {
+        justify-content: center;
+    }
+    .loading-gif img{
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    
+    .logo {
+        height: 45px;
+    }
+    
+    .testimonial-card {
+        padding: 30px 20px;
+    }
+    .loading-gif img{
+        width: 100%;
+        height: auto;
+    }
+}
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="https://www.americanpolling.org/amac/image/amac_logo.svg" alt="AMAC Logo" class="logo">
+            
+        </div>
+    </header>
+
+
+    <!-- Testimonial Section -->
+    <section class="testimonials">
+        <div class="container">
+            <!--<h2 class="section-title">What Patriots Are Saying</h2>-->
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    
+                    <p><strong>Thank you.</strong>
+                    <br> We will be emailing a welcome pack in the next 24hrs and we are preparing your shipment. Meanwhile there is an important message we'd like you to see in a few seconds.</p>
+                    <div class="loading-gif">
+                        <img src="https://www.americanpolling.org/amac/image/Pause GIF undefined.gif" alt="GIF" >
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Don't Let Them Win by Default. Every new AMAC member makes our movement stronger. More powerful. More impossible to ignore. And when you join us, you'll be rewarded handsomely with exclusive savings, insider intel, and the peace of mind that comes from knowingâ€¦ You didn't sit this one out.</p>
+        </div>
+    </footer>
+ <script type="text/javascript">
+    function Redirect() {
+        window.location.href = "https://lopsol.iljmp.com/153/fe";
+    }
+
+    // Run after 7 seconds
+    setTimeout(Redirect, 7000);
+</script>
+
+<script src="./amac_js/script.js?v=<?= filemtime('amac_js/script.js'); ?>"></script>
+
+<script type="text/javascript" src="https://lopsol.iljmp.com/improvely.js"></script>
+<script type="text/javascript">
+improvely.init('lopsol', 244);
+improvely.conversion({
+	goal: 'optin',    
+	revenue: 0,   
+	reference: '1160'
+});
+</script>
+<noscript>
+<img src="https://lopsol.iljmp.com/track/conversion?project=244&goal=optin&revenue=0&reference=1160" width="1" height="1" />
+</noscript>
+
+</body>
+</html>
+

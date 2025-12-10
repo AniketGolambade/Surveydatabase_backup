@@ -1,0 +1,8 @@
+[18-Aug-2025 06:25:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/polling/public_html/amac/amac_submit_form.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/polling/public_html/amac/amac_submit_form.php on line 36
+[18-Aug-2025 06:26:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/polling/public_html/amac/amac_submit_form.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/polling/public_html/amac/amac_submit_form.php on line 36
